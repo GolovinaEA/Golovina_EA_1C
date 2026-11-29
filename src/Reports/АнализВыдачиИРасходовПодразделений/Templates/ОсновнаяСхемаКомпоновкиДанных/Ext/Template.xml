@@ -7,16 +7,6 @@
 	<dataSet xsi:type="DataSetQuery">
 		<name>НаборДанных1</name>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>СуммаРасхода</dataPath>
-			<field>СуммаРасхода</field>
-			<title xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сумма расхода</v8:content>
-				</v8:item>
-			</title>
-		</field>
-		<field xsi:type="DataSetFieldField">
 			<dataPath>Количество</dataPath>
 			<field>Количество</field>
 		</field>
@@ -32,31 +22,110 @@
 			<dataPath>Номенклатура</dataPath>
 			<field>Номенклатура</field>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидЦены</dataPath>
+			<field>ВидЦены</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаВыдачи</dataPath>
+			<field>СуммаВыдачи</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма выдачи</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СебестоимостьЗакупки</dataPath>
+			<field>СебестоимостьЗакупки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Себестоимость закупки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВаловаяПрибыль</dataPath>
+			<field>ВаловаяПрибыль</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валовая прибыль</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументРеализации</dataPath>
+			<field>ДокументРеализации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ реализации</v8:content>
+				</v8:item>
+			</title>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-	РеализацияТоваровУслугТовары.Ссылка.Подразделение КАК Подразделение,
-	РеализацияТоваровУслугТовары.СтатьяРасходов КАК СтатьяРасходов,
+	Подразделения.Наименование КАК Подразделение,
+	СтатьиРасходов.Наименование КАК СтатьяРасходов,
 	РеализацияТоваровУслугТовары.Номенклатура КАК Номенклатура,
+	РеализацияТоваровУслугТовары.Ссылка КАК ДокументРеализации,
 	СУММА(РеализацияТоваровУслугТовары.Количество) КАК Количество,
-	СУММА(РеализацияТоваровУслугТовары.Сумма) КАК СуммаРасхода
+	СУММА(РеализацияТоваровУслугТовары.Сумма) КАК СуммаВыдачи,
+	СУММА(РеализацияТоваровУслугТовары.Количество * ЕСТЬNULL(ЦеныЗакупки.Цена, 0)) КАК СебестоимостьЗакупки,
+	СУММА(РеализацияТоваровУслугТовары.Сумма - РеализацияТоваровУслугТовары.Количество * ЕСТЬNULL(ЦеныЗакупки.Цена, 0)) КАК ВаловаяПрибыль
 ИЗ
 	Документ.РеализацияТоваровУслуг.Товары КАК РеализацияТоваровУслугТовары
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Подразделения КАК Подразделения
+		ПО РеализацияТоваровУслугТовары.Ссылка.Подразделение = Подразделения.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СтатьиРасходов КАК СтатьиРасходов
+		ПО РеализацияТоваровУслугТовары.СтатьяРасходов = СтатьиРасходов.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ЦеныНоменклатуры.СрезПоследних(, ВидЦены = ЗНАЧЕНИЕ(Перечисление.ВидыЦен.Закупочная)) КАК ЦеныЗакупки
+		ПО РеализацияТоваровУслугТовары.Номенклатура = ЦеныЗакупки.Номенклатура
 ГДЕ
 	РеализацияТоваровУслугТовары.Ссылка.Проведен = ИСТИНА
 
 СГРУППИРОВАТЬ ПО
-	РеализацияТоваровУслугТовары.Ссылка.Подразделение,
-	РеализацияТоваровУслугТовары.СтатьяРасходов,
-	РеализацияТоваровУслугТовары.Номенклатура</query>
+	Подразделения.Наименование,
+	СтатьиРасходов.Наименование,
+	РеализацияТоваровУслугТовары.Номенклатура,
+	РеализацияТоваровУслугТовары.Ссылка</query>
 	</dataSet>
 	<totalField>
 		<dataPath>Количество</dataPath>
 		<expression>Сумма(Количество)</expression>
 	</totalField>
 	<totalField>
-		<dataPath>СуммаРасхода</dataPath>
-		<expression>Сумма(СуммаРасхода)</expression>
+		<dataPath>СуммаВыдачи</dataPath>
+		<expression>Сумма(СуммаВыдачи)</expression>
 	</totalField>
+	<totalField>
+		<dataPath>СебестоимостьЗакупки</dataPath>
+		<expression>Сумма(СебестоимостьЗакупки)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВаловаяПрибыль</dataPath>
+		<expression>Сумма(ВаловаяПрибыль)</expression>
+	</totalField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
@@ -66,19 +135,22 @@
 					<dcsset:field>Подразделение</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>СтатьяРасходов</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>Номенклатура</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>СтатьяРасходов</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СебестоимостьЗакупки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВаловаяПрибыль</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>Количество</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>СуммаРасхода</dcsset:field>
+					<dcsset:field>СуммаВыдачи</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">

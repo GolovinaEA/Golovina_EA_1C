@@ -215,29 +215,29 @@
 			<Metadata name="InformationRegister.ЦеныНоменклатуры.Dimension.ВидЦены" id="e1d54111-8beb-4644-bff4-22614901b6e8"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="1846f543-a329-4c12-ab6a-f1e5a22c44e4" configVersion="32b006dc9588f74b8dd4fbb60077373b00000000"/>
-		<Metadata name="Report.АнализВыдачиИРасходовПодразделений" id="73325b1c-3f58-4545-9606-fb962ac2fca9" configVersion="2200ce6976acd741bf170776f7b7f87000000000"/>
-		<Metadata name="Report.АнализВыдачиИРасходовПодразделений.Template.ОсновнаяСхемаКомпоновкиДанных" id="c2de5fa5-ecc5-4cdc-a735-100214e4541f" configVersion="941ce2af3f604942999e20afba2ea77100000000"/>
-		<Metadata name="Report.АнализВыдачиИРасходовПодразделений.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="c2de5fa5-ecc5-4cdc-a735-100214e4541f.0" configVersion="7cb6a742394e6c4884b7510d3d9b8a5900000000"/>
+		<Metadata name="Report.АнализВыдачиИРасходовПодразделений" id="73325b1c-3f58-4545-9606-fb962ac2fca9" configVersion="51e3514da045a7419db690932df18ee900000000"/>
+		<Metadata name="Report.АнализВыдачиИРасходовПодразделений.Template.ОсновнаяСхемаКомпоновкиДанных" id="c2de5fa5-ecc5-4cdc-a735-100214e4541f" configVersion="9e98d49052dba44fb67735a9073fffae00000000"/>
+		<Metadata name="Report.АнализВыдачиИРасходовПодразделений.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="c2de5fa5-ecc5-4cdc-a735-100214e4541f.0" configVersion="8b5f0f982735ee4a89a82f7190c96d3f00000000"/>
 		<Metadata name="Report.ВедомостьПоТоварамНаСкладах" id="81e8ce0f-6311-40d5-8ff9-db99f0019914" configVersion="66f7e8dcd875ed42a82142dced722e2e00000000"/>
 		<Metadata name="Report.ВедомостьПоТоварамНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных" id="3a172092-dbc1-4cba-8b3d-c399f0284dbc" configVersion="51ccb32399c028469bd06090d6b655c700000000"/>
 		<Metadata name="Report.ВедомостьПоТоварамНаСкладах.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="3a172092-dbc1-4cba-8b3d-c399f0284dbc.0" configVersion="ad7512ef6e37a9408688abfd314001ca00000000"/>
 		<Metadata name="Report.ЗадолженностьКлиентов" id="b772b0c8-baca-4612-890d-03e57d6eb392" configVersion="59257ca5e4ef46429fec8b938cc8ae3b00000000"/>
 		<Metadata name="Report.ЗадолженностьКлиентов.Template.ОсновнаяСхемаКомпоновкиДанных" id="b1f57c4b-1ed6-43b4-a2e0-769c3b0e8471" configVersion="de4b3f312064eb40a33432cdacfe35d700000000"/>
 		<Metadata name="Report.ЗадолженностьКлиентов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="b1f57c4b-1ed6-43b4-a2e0-769c3b0e8471.0" configVersion="736b3979c43a194493add5eb5dc2dd1100000000"/>
-		<Metadata name="Report.КонтрольРезервовИЗаказов" id="7c4b2b9b-7093-47ee-8211-327ec3fc84d4" configVersion="1f73983812c64e4ea409faac779388ae00000000"/>
-		<Metadata name="Report.КонтрольРезервовИЗаказов.Template.ОсновнаяСхемаКомпоновкиДанных" id="2735c06f-6ba2-47db-a3b0-a8803f9ddf19" configVersion="1dda757c7bf7764da840ca558b35f03e00000000"/>
-		<Metadata name="Report.КонтрольРезервовИЗаказов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="2735c06f-6ba2-47db-a3b0-a8803f9ddf19.0" configVersion="3b7214c25dd57e47bff0398dc6b6756400000000"/>
+		<Metadata name="Report.КонтрольРезервовИЗаказов" id="7c4b2b9b-7093-47ee-8211-327ec3fc84d4" configVersion="666b868d787e6043bbffb5d8d3f4d91000000000"/>
+		<Metadata name="Report.КонтрольРезервовИЗаказов.Template.ОсновнаяСхемаКомпоновкиДанных" id="2735c06f-6ba2-47db-a3b0-a8803f9ddf19" configVersion="baf3ddd9782b1c43b7be7a8d6fbd7bf100000000"/>
+		<Metadata name="Report.КонтрольРезервовИЗаказов.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="2735c06f-6ba2-47db-a3b0-a8803f9ddf19.0" configVersion="032d03d5f39afe4b92558de264ba076f00000000"/>
 		<Metadata name="Report.ПрайсЛистНоменклатуры" id="844a5378-66be-446b-bac5-3672eee62149" configVersion="15f56318e90b8a47b843ecb5445f5b3a00000000"/>
 		<Metadata name="Report.ПрайсЛистНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных" id="ad553ca0-ed5d-4c37-ba0f-d130e81173c6" configVersion="fb3198107f076f46bc6a396ce2f799d100000000"/>
 		<Metadata name="Report.ПрайсЛистНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="ad553ca0-ed5d-4c37-ba0f-d130e81173c6.0" configVersion="61c154ae24046e4e92f6012c3fff59e800000000"/>
-		<Metadata name="Role.Администратор" id="7523205a-c0b4-4db5-b47f-917c80497143" configVersion="aa8f664e04c24a46870f96891d6bc4dd00000000"/>
-		<Metadata name="Role.Администратор.Rights" id="7523205a-c0b4-4db5-b47f-917c80497143.0" configVersion="c378f0c2cac6024c9e7b423ebeab7ac600000000"/>
-		<Metadata name="Role.Кладовщик" id="1f442168-c0db-49fc-a187-0d76e42beb08" configVersion="954e8423ab88ce45820484d4cc27fcba00000000"/>
-		<Metadata name="Role.Кладовщик.Rights" id="1f442168-c0db-49fc-a187-0d76e42beb08.0" configVersion="567a0f4f607f0a4e9614fafc4c03d7cc00000000"/>
-		<Metadata name="Role.МенеджерОИТО" id="0af848e7-e949-4a6d-882e-b8cab0a060ac" configVersion="79dfe114360bb84db01158528e770f7a00000000"/>
-		<Metadata name="Role.МенеджерОИТО.Rights" id="0af848e7-e949-4a6d-882e-b8cab0a060ac.0" configVersion="ece056bad28a8d4d8640a302a69c14a900000000"/>
-		<Metadata name="Role.Сотрудник" id="ac73dc84-3725-4a75-8453-e5b44bf70c9c" configVersion="37cd65f96749394ba79cfdd832eaf08e00000000"/>
-		<Metadata name="Role.Сотрудник.Rights" id="ac73dc84-3725-4a75-8453-e5b44bf70c9c.0" configVersion="40d29feaf8fa61449f1352ded567bb5d00000000"/>
+		<Metadata name="Role.Администратор" id="7523205a-c0b4-4db5-b47f-917c80497143" configVersion="b3450c2c3bcc634e8b7549142edf313200000000"/>
+		<Metadata name="Role.Администратор.Rights" id="7523205a-c0b4-4db5-b47f-917c80497143.0" configVersion="fd45499a98343d49a63883938197a76500000000"/>
+		<Metadata name="Role.Кладовщик" id="1f442168-c0db-49fc-a187-0d76e42beb08" configVersion="13e2f49085e4a54c83ab385c45ad617d00000000"/>
+		<Metadata name="Role.Кладовщик.Rights" id="1f442168-c0db-49fc-a187-0d76e42beb08.0" configVersion="b9e2f581a19b5a47be0f620221100c4a00000000"/>
+		<Metadata name="Role.МенеджерОИТО" id="0af848e7-e949-4a6d-882e-b8cab0a060ac" configVersion="8297eb0813d3d549ae88915a4bd32dac00000000"/>
+		<Metadata name="Role.МенеджерОИТО.Rights" id="0af848e7-e949-4a6d-882e-b8cab0a060ac.0" configVersion="34635f489b5bea4eb400cb0a189a435b00000000"/>
+		<Metadata name="Role.Сотрудник" id="ac73dc84-3725-4a75-8453-e5b44bf70c9c" configVersion="dc249b2a040de843af36c360cca33dc700000000"/>
+		<Metadata name="Role.Сотрудник.Rights" id="ac73dc84-3725-4a75-8453-e5b44bf70c9c.0" configVersion="4dcbf3d0b84a2847a5d66b21ebf2e01700000000"/>
 		<Metadata name="Subsystem.ВзаимозачетыИАналитика" id="9ecc840a-d632-4c8f-8b9f-94e0db89d97e" configVersion="d2d57f24b7e30f4dbf99ff9cc638920b00000000"/>
 		<Metadata name="Subsystem.Закупки" id="0b6547c1-0a6a-4c50-ab56-c9bfc401701e" configVersion="276ecd78a075a44c8a57c8f9b1dea6a400000000"/>
 		<Metadata name="Subsystem.Продажи" id="75cb6c7a-9eec-4f46-9808-e0d5b95e8e12" configVersion="29d8d0ac5c035347abe3956c07a294be00000000"/>
