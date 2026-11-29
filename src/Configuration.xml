@@ -279,6 +279,7 @@
 			<Document>ЗаказКлиента</Document>
 			<Document>РеализацияТоваровУслуг</Document>
 			<Document>ВозвратТоваровОтКлиента</Document>
+			<Document>ПеремещениеТоваров</Document>
 			<Enum>СтавкиНДС</Enum>
 			<Enum>ТипыКонтрагентов</Enum>
 			<Enum>ВидыЦен</Enum>
