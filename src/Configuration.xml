@@ -289,6 +289,7 @@
 			<Report>ВедомостьПоТоварамНаСкладах</Report>
 			<Report>КонтрольРезервовИЗаказов</Report>
 			<Report>АнализВыдачиИРасходовПодразделений</Report>
+			<Report>ЗадолженностьКлиентов</Report>
 			<DataProcessor>ЗагрузкаПрайсЛистов</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
