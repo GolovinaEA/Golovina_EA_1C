@@ -288,6 +288,7 @@
 			<Enum>СтатусыЗаказов</Enum>
 			<Report>ВедомостьПоТоварамНаСкладах</Report>
 			<Report>КонтрольРезервовИЗаказов</Report>
+			<Report>АнализВыдачиИРасходовПодразделений</Report>
 			<DataProcessor>ЗагрузкаПрайсЛистов</DataProcessor>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
