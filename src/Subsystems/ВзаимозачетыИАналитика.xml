@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.УстановкаЦенНоменклатуры</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОрганизацияУчета</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.КонтролироватьОстаткиПриОтгрузке</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ЗагрузкаПрайсЛистов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
