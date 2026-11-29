@@ -134,7 +134,7 @@
 		<Metadata name="Document.ЗаказКлиента.Form.ФормаСписка" id="d57b55a7-3cf3-41ec-935e-3d1574bbc4c5" configVersion="c1f1959716c6e842a57fcbd224132faf00000000"/>
 		<Metadata name="Document.ЗаказКлиента.Form.ФормаСписка.Form" id="d57b55a7-3cf3-41ec-935e-3d1574bbc4c5.0" configVersion="f8ded89f95c7ea43835a88dcfbc9136500000000"/>
 		<Metadata name="Document.ЗаказКлиента.ObjectModule" id="29171888-0f1e-4cdb-b41e-d78e5af553d4.0" configVersion="7e68385ef60e3f469fe27cad7481a44000000000"/>
-		<Metadata name="Document.ЗаказПоставщику" id="3f367d5c-97a0-4493-896b-9df4e39168b8" configVersion="d71f9de718b28d4a814b05f2fd0be05100000000">
+		<Metadata name="Document.ЗаказПоставщику" id="3f367d5c-97a0-4493-896b-9df4e39168b8" configVersion="99f5346832c111488edc739b8accd3aa00000000">
 			<Metadata name="Document.ЗаказПоставщику.TabularSection.Товары.Attribute.Сумма" id="06f816e1-d93d-42dd-b180-79efe1a04bfc"/>
 			<Metadata name="Document.ЗаказПоставщику.TabularSection.Товары.Attribute.Цена" id="09628075-a2c8-4cee-9246-9a766641cd14"/>
 			<Metadata name="Document.ЗаказПоставщику.TabularSection.Товары.Attribute.Количество" id="31b0b4c6-52d1-4f68-8b14-38dab69c4e28"/>
@@ -144,10 +144,12 @@
 			<Metadata name="Document.ЗаказПоставщику.TabularSection.Товары" id="5862e890-5bd7-48b0-bd62-0faed4815114"/>
 			<Metadata name="Document.ЗаказПоставщику.Attribute.БанковскийСчет" id="6a6b5764-4f48-4fcc-a754-6f7dee473bf1"/>
 			<Metadata name="Document.ЗаказПоставщику.TabularSection.Товары.Attribute.Номенклатура" id="a0213bd5-bcda-473d-9723-c0784cabdc63"/>
+			<Metadata name="Document.ЗаказПоставщику.Attribute.СуммаДокумента" id="be5dba4e-4e1a-43fb-99f1-328318c085fc"/>
 			<Metadata name="Document.ЗаказПоставщику.Attribute.Склад" id="c43a7530-9963-45e7-8c48-3bd2afe2f789"/>
 			<Metadata name="Document.ЗаказПоставщику.TabularSection.Товары.Attribute.СтатьяРасходов" id="cfa15d83-ed09-4748-a172-be2afafdc47d"/>
-			<Metadata name="Document.ЗаказПоставщику.Attribute.СуммаДокумента" id="ecbd1eec-72d9-434e-a4ff-c6c297bb5879"/>
 		</Metadata>
+		<Metadata name="Document.ЗаказПоставщику.Form.ФормаДокумента" id="13298143-e976-438b-8624-5d3aaf0c4621" configVersion="63b7a4fd7f4737478ab5b18c45ffc88000000000"/>
+		<Metadata name="Document.ЗаказПоставщику.Form.ФормаДокумента.Form" id="13298143-e976-438b-8624-5d3aaf0c4621.0" configVersion="3eb5829601abb74ba4209f99b650293500000000"/>
 		<Metadata name="Document.ЗаказПоставщику.Form.ФормаСписка" id="605e5870-ade3-4043-8dab-ea8226ecb7d3" configVersion="32ce97304f2f0741953117fbf39107b900000000"/>
 		<Metadata name="Document.ЗаказПоставщику.Form.ФормаСписка.Form" id="605e5870-ade3-4043-8dab-ea8226ecb7d3.0" configVersion="f9e0dc2ebff7be4d8cfadf3d289a80fe00000000"/>
 		<Metadata name="Document.ИнвентаризацияТоваров" id="a3b5b833-f99e-4557-bb20-25f31c677622" configVersion="eb4035e6ffa6f9468a638adeed717bca00000000">
