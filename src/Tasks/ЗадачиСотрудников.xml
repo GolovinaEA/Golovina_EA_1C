@@ -56,7 +56,7 @@
 			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
 			<CreateOnInput>DontUse</CreateOnInput>
 			<DefaultObjectForm/>
-			<DefaultListForm/>
+			<DefaultListForm>Task.ЗадачиСотрудников.Form.ФормаСписка</DefaultListForm>
 			<DefaultChoiceForm/>
 			<AuxiliaryObjectForm/>
 			<AuxiliaryListForm/>
@@ -76,6 +76,7 @@
 			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
 		</Properties>
 		<ChildObjects>
+			<Form>ФормаСписка</Form>
 			<AddressingAttribute uuid="702ee7e8-89d5-458c-981e-a3515ad2ed76">
 				<Properties>
 					<Name>Исполнитель</Name>
