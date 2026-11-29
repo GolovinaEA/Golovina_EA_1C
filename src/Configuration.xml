@@ -254,6 +254,10 @@
 			<Subsystem>Закупки</Subsystem>
 			<Subsystem>Склад</Subsystem>
 			<Subsystem>ВзаимозачетыИАналитика</Subsystem>
+			<Role>Администратор</Role>
+			<Role>МенеджерОИТО</Role>
+			<Role>Кладовщик</Role>
+			<Role>Сотрудник</Role>
 			<CommonModule>УправлениеЗапасамиСервер</CommonModule>
 			<Constant>ОрганизацияУчета</Constant>
 			<Constant>КонтролироватьОстаткиПриОтгрузке</Constant>
