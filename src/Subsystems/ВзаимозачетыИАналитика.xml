@@ -22,6 +22,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОрганизацияУчета</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.КонтролироватьОстаткиПриОтгрузке</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ЗагрузкаПрайсЛистов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ВедомостьПоТоварамНаСкладах</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.КонтрольРезервовИЗаказов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
