@@ -40,7 +40,7 @@
 		<Metadata name="Catalog.СтатьиРасходов" id="260ae481-932e-4a7b-868a-b2d7c7b1b78a" configVersion="947272386e718342b4d72adfa8f2c28000000000"/>
 		<Metadata name="CommonModule.УправлениеЗапасамиСервер" id="c1292013-bb3e-46ea-ac7e-f6cb5d02e5d9" configVersion="f3a4ba47db92b44680e0623ac018467500000000"/>
 		<Metadata name="CommonModule.УправлениеЗапасамиСервер.Module" id="c1292013-bb3e-46ea-ac7e-f6cb5d02e5d9.0" configVersion="92da1a240df13a4a9121cdf6ccca16d300000000"/>
-		<Metadata name="Configuration.ГоловинаЕА_70194059" id="aa19d1a1-1061-496a-8430-0939cc14b663" configVersion="bac4f8b98db2b340ad0ade223f6b1b1000000000"/>
+		<Metadata name="Configuration.ГоловинаЕА_70194059" id="aa19d1a1-1061-496a-8430-0939cc14b663" configVersion="f42d0a9f92d70a4c80defd0dfcbc3a8a00000000"/>
 		<Metadata name="Configuration.ГоловинаЕА_70194059.CommandInterface" id="88d30524-f7f1-46ab-9645-0f33fe769dbc.a" configVersion="f4e4a0658b0d9c44a89b28d4cc2806b900000000"/>
 		<Metadata name="Constant.КонтролироватьОстаткиПриОтгрузке" id="c2245024-c97e-4445-b08a-7b6e77edd273" configVersion="8c8126856bf4b04d9f8412a455ada7b200000000"/>
 		<Metadata name="Constant.ОрганизацияУчета" id="11c72f3c-c1ee-43de-856b-fca53761044a" configVersion="156a50d83b030e47b97714fa65eeecbe00000000"/>
@@ -148,6 +148,17 @@
 			<Metadata name="Document.РеализацияТоваровУслуг.Attribute.Клиент" id="f0dd7923-345d-4fc1-871b-6a185b75978c"/>
 		</Metadata>
 		<Metadata name="Document.РеализацияТоваровУслуг.ObjectModule" id="e4c74890-cde2-4205-9017-93c64b0211e5.0" configVersion="d643844a63bcfa458a2fbddcfac44b7000000000"/>
+		<Metadata name="Document.СписаниеТоваров" id="827e2795-03f5-42e0-88a9-69797efda094" configVersion="6241d61d961f67468948e1cea716d0a300000000">
+			<Metadata name="Document.СписаниеТоваров.TabularSection.Товары.Attribute.Количество" id="36b2720f-1b1d-4c7f-909e-f091fdbce650"/>
+			<Metadata name="Document.СписаниеТоваров.Attribute.Ответственный" id="42832284-2fb0-4b4d-893a-3b4ec526df45"/>
+			<Metadata name="Document.СписаниеТоваров.Attribute.Склад" id="53602f99-9478-40b9-94f4-fa63cf384bf4"/>
+			<Metadata name="Document.СписаниеТоваров.Attribute.СуммаДокумента" id="73c92b0f-eea6-405f-8e5d-04c6ae432379"/>
+			<Metadata name="Document.СписаниеТоваров.TabularSection.Товары.Attribute.Сумма" id="79517685-5541-4c0c-b23a-beb38459a8e4"/>
+			<Metadata name="Document.СписаниеТоваров.TabularSection.Товары.Attribute.Номенклатура" id="9c24ee03-c980-4113-b8a8-dfb6429c5a6d"/>
+			<Metadata name="Document.СписаниеТоваров.TabularSection.Товары" id="c1b4e5c1-3d9c-49d1-b46b-4fab5cf1eaea"/>
+			<Metadata name="Document.СписаниеТоваров.Attribute.ПричинаСписания" id="cf5015a3-050e-4ce2-8d23-bbed774e455c"/>
+		</Metadata>
+		<Metadata name="Document.СписаниеТоваров.ObjectModule" id="827e2795-03f5-42e0-88a9-69797efda094.0" configVersion="086e7acbea5c394c87d6bced1f090d8100000000"/>
 		<Metadata name="Document.УстановкаЦенНоменклатуры" id="8dfb5831-3069-4c00-8f7d-6070c1450435" configVersion="24dac7249deed54185d834149d47e01900000000">
 			<Metadata name="Document.УстановкаЦенНоменклатуры.Attribute.ВидЦены" id="220cc64a-566e-40d7-b5fb-d32044c2eaf7"/>
 			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection.Товары" id="23e27fac-b7ac-4c2c-8822-9d327793d0dd"/>
@@ -178,7 +189,7 @@
 		<Metadata name="Subsystem.ВзаимозачетыИАналитика" id="9ecc840a-d632-4c8f-8b9f-94e0db89d97e" configVersion="43ad24582197814281e582d6969ab67200000000"/>
 		<Metadata name="Subsystem.Закупки" id="0b6547c1-0a6a-4c50-ab56-c9bfc401701e" configVersion="276ecd78a075a44c8a57c8f9b1dea6a400000000"/>
 		<Metadata name="Subsystem.Продажи" id="75cb6c7a-9eec-4f46-9808-e0d5b95e8e12" configVersion="4ecf776086f0f846af224985bb949a8a00000000"/>
-		<Metadata name="Subsystem.Склад" id="1384ab25-53a4-40c7-b0ad-d293ae955eec" configVersion="53aea5a84d5c4149962b874c62467fc600000000"/>
+		<Metadata name="Subsystem.Склад" id="1384ab25-53a4-40c7-b0ad-d293ae955eec" configVersion="385b684959ca1d488e3d7f60f894953d00000000"/>
 		<Metadata name="Task.ЗадачиСотрудников" id="17c2ea0a-669f-48ed-8e02-2ba95edea15d" configVersion="410b8117381a6d498bd3b6386c0ec38c00000000">
 			<Metadata name="Task.ЗадачиСотрудников.AddressingAttribute.Исполнитель" id="702ee7e8-89d5-458c-981e-a3515ad2ed76"/>
 		</Metadata>
