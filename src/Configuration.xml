@@ -281,6 +281,7 @@
 			<Document>ВозвратТоваровОтКлиента</Document>
 			<Document>ПеремещениеТоваров</Document>
 			<Document>СписаниеТоваров</Document>
+			<Document>ИнвентаризацияТоваров</Document>
 			<Enum>СтавкиНДС</Enum>
 			<Enum>ТипыКонтрагентов</Enum>
 			<Enum>ВидыЦен</Enum>
