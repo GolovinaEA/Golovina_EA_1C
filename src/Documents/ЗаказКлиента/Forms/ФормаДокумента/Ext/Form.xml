@@ -3,7 +3,7 @@
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
-	<AutoCommandBar name="" id="-1"/>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
 		<InputField name="Номер" id="1">
 			<DataPath>Объект.Number</DataPath>
@@ -88,6 +88,9 @@
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="СпособПолученияКонтекстноеМеню" id="35"/>
 			<ExtendedTooltip name="СпособПолученияРасширеннаяПодсказка" id="36"/>
+			<Events>
+				<Event name="OnChange">СпособПолученияПриИзменении</Event>
+			</Events>
 		</InputField>
 		<Table name="Товары" id="37">
 			<Representation>List</Representation>
