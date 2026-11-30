@@ -61,13 +61,6 @@
 			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="23"/>
 			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="24"/>
 		</InputField>
-		<InputField name="СуммаДокумента" id="25">
-			<DataPath>Объект.СуммаДокумента</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="26"/>
-			<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="27"/>
-		</InputField>
 		<InputField name="КонтактноеЛицо" id="28">
 			<DataPath>Объект.КонтактноеЛицо</DataPath>
 			<EditMode>EnterOnInput</EditMode>
@@ -139,6 +132,9 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="54"/>
 					<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="55"/>
+					<Events>
+						<Event name="OnChange">ТоварыНоменклатураПриИзменении</Event>
+					</Events>
 				</InputField>
 				<InputField name="ТоварыКоличество" id="56">
 					<DataPath>Объект.Товары.Количество</DataPath>
@@ -146,6 +142,9 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="57"/>
 					<ExtendedTooltip name="ТоварыКоличествоРасширеннаяПодсказка" id="58"/>
+					<Events>
+						<Event name="OnChange">ТоварыКоличествоПриИзменении</Event>
+					</Events>
 				</InputField>
 				<InputField name="ТоварыЦена" id="59">
 					<DataPath>Объект.Товары.Цена</DataPath>
@@ -153,10 +152,14 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыЦенаКонтекстноеМеню" id="60"/>
 					<ExtendedTooltip name="ТоварыЦенаРасширеннаяПодсказка" id="61"/>
+					<Events>
+						<Event name="OnChange">ТоварыЦенаПриИзменении</Event>
+					</Events>
 				</InputField>
 				<InputField name="ТоварыСумма" id="62">
 					<DataPath>Объект.Товары.Сумма</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.Товары.TotalСумма</FooterDataPath>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыСуммаКонтекстноеМеню" id="63"/>
 					<ExtendedTooltip name="ТоварыСуммаРасширеннаяПодсказка" id="64"/>
@@ -170,6 +173,14 @@
 				</InputField>
 			</ChildItems>
 		</Table>
+		<InputField name="СуммаДокумента" id="25">
+			<DataPath>Объект.СуммаДокумента</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="27"/>
+		</InputField>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
