@@ -29,7 +29,12 @@
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.БИК" id="e4a20955-3aff-47f8-8cec-d2d73cbea867"/>
 		</Metadata>
 		<Metadata name="Catalog.ВидыНоменклатуры" id="39e14eff-ec5a-4214-9662-aa62c277d002" configVersion="8641b7c7d804954094440f873cdc78ba00000000"/>
-		<Metadata name="Catalog.Договоры" id="8c3c48ac-c257-4a06-b9a4-b182204c106e" configVersion="d5b5adec40e6694c975bfae6e34a294b00000000"/>
+		<Metadata name="Catalog.Договоры" id="8c3c48ac-c257-4a06-b9a4-b182204c106e" configVersion="11a2590d1048394d861e83c9e6db919000000000">
+			<Metadata name="Catalog.Договоры.Attribute.НомерДоговора" id="306d1879-1a06-4531-a4b5-204d840467d5"/>
+			<Metadata name="Catalog.Договоры.Attribute.ДатаДоговора" id="562b25e7-6095-4acf-8956-4d7e359dffe7"/>
+			<Metadata name="Catalog.Договоры.Attribute.ВидЦен" id="6c6ac4d2-0896-4a38-aa93-b1075c3f0f90"/>
+			<Metadata name="Catalog.Договоры.Attribute.СрокДействия" id="c9147d3e-f155-44aa-80dd-2c4673cd865f"/>
+		</Metadata>
 		<Metadata name="Catalog.Должности" id="804f9879-af00-4996-aa4d-c6d0a4d7e861" configVersion="0ba1830828d81f4fa18315a6e95f4cbe00000000"/>
 		<Metadata name="Catalog.ЕдиницыИзмерения" id="7737aacc-81a3-4578-b1bd-c151d23ee968" configVersion="33c25d60d26ced41bf4ba186f7a514de00000000"/>
 		<Metadata name="Catalog.КонтактныеЛица" id="02009951-7eb6-4687-95e5-17ddc57dc027" configVersion="0f5c3a9a32d48943b6fe1abf55a8778f00000000">
@@ -37,7 +42,9 @@
 			<Metadata name="Catalog.КонтактныеЛица.Attribute.Телефон" id="6a661195-6de9-4acf-8578-e32aa22a903b"/>
 			<Metadata name="Catalog.КонтактныеЛица.Attribute.ЭлектроннаяПочта" id="940299ef-e3e0-43c5-9e1e-b4445bab5ce3"/>
 		</Metadata>
-		<Metadata name="Catalog.Контрагенты" id="624999ac-5381-4cbf-a827-a2990e6785f9" configVersion="c54eedc4d03d3c43a15f9f6ddf6a942200000000"/>
+		<Metadata name="Catalog.Контрагенты" id="624999ac-5381-4cbf-a827-a2990e6785f9" configVersion="8f3ed8137e334b47b4f8491d0216e75600000000">
+			<Metadata name="Catalog.Контрагенты.Attribute.Подразделение" id="70322e24-2ae4-4412-9d53-d9cf7968a76b"/>
+		</Metadata>
 		<Metadata name="Catalog.КорпусаИПомещения" id="247d69cb-af75-42a7-9de6-370741d81b05" configVersion="65c7058b70bc5148a92abff1adbda79200000000"/>
 		<Metadata name="Catalog.Номенклатура" id="69327568-55e5-4a0d-ac43-ff85df646bd9" configVersion="87258d11bf4d9445a33251d657e9f50500000000">
 			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="16e889f5-e1dc-4d91-8e0f-22f9094b5de9"/>
@@ -279,8 +286,8 @@
 		<Metadata name="Report.ПрайсЛистНоменклатуры" id="844a5378-66be-446b-bac5-3672eee62149" configVersion="15f56318e90b8a47b843ecb5445f5b3a00000000"/>
 		<Metadata name="Report.ПрайсЛистНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных" id="ad553ca0-ed5d-4c37-ba0f-d130e81173c6" configVersion="fb3198107f076f46bc6a396ce2f799d100000000"/>
 		<Metadata name="Report.ПрайсЛистНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="ad553ca0-ed5d-4c37-ba0f-d130e81173c6.0" configVersion="61c154ae24046e4e92f6012c3fff59e800000000"/>
-		<Metadata name="Role.Администратор" id="7523205a-c0b4-4db5-b47f-917c80497143" configVersion="de3e2a88fdc73742825a8321f909203100000000"/>
-		<Metadata name="Role.Администратор.Rights" id="7523205a-c0b4-4db5-b47f-917c80497143.0" configVersion="396dd6a009f4a84b94f1e0bf3a26b6a600000000"/>
+		<Metadata name="Role.Администратор" id="7523205a-c0b4-4db5-b47f-917c80497143" configVersion="f947bd308775f849a3d1fb01a87103c000000000"/>
+		<Metadata name="Role.Администратор.Rights" id="7523205a-c0b4-4db5-b47f-917c80497143.0" configVersion="53b6db5228465547809e3013901083c600000000"/>
 		<Metadata name="Role.Кладовщик" id="1f442168-c0db-49fc-a187-0d76e42beb08" configVersion="4240656789e1bd4495212e0ba47963c000000000"/>
 		<Metadata name="Role.Кладовщик.Rights" id="1f442168-c0db-49fc-a187-0d76e42beb08.0" configVersion="ae63081d963a754989f7a90a2d47f9ec00000000"/>
 		<Metadata name="Role.МенеджерОИТО" id="0af848e7-e949-4a6d-882e-b8cab0a060ac" configVersion="51074257158e184db8a7228c45501ad900000000"/>
