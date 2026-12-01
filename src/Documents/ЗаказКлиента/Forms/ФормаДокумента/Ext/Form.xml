@@ -27,6 +27,7 @@
 			<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="9"/>
 			<Events>
 				<Event name="OnChange">КлиентПриИзменении</Event>
+				<Event name="StartChoice">КлиентНачалоВыбора</Event>
 			</Events>
 		</InputField>
 		<InputField name="Подразделение" id="10">
