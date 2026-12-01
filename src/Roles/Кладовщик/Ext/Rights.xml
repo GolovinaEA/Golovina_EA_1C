@@ -667,7 +667,7 @@
 		</right>
 	</object>
 	<object>
-		<name>BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя</name>
+		<name>BusinessProcess.ОбработкаЗаказаКлиента</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

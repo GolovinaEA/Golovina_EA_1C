@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="2f85581a-a49a-4a3c-a242-8e7b19d88211">
+		<Name>Кладовщик</Name>
+		<Code>000000002</Code>
+		<Description>Кладовщик</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="9a6a91d4-0474-4408-a0e5-f1f01cb63f59">
+		<Name>МенеджерОИТО</Name>
+		<Code>000000001</Code>
+		<Description>Менеджер ОИТО</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

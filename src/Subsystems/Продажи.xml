@@ -21,7 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияТоваровУслуг</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровОтКлиента</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачиСотрудников</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ОбработкаЗаказаКлиента</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КонтрольРезервовИЗаказов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.АнализВыдачиИРасходовПодразделений</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ЗадолженностьКлиентов</xr:Item>

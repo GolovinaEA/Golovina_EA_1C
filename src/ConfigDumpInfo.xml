@@ -17,12 +17,12 @@
 			<Metadata name="AccumulationRegister.РезервыТоваров.Dimension.ЗаказКлиента" id="7b7a4839-5252-4a83-9bcc-56e89c826d85"/>
 			<Metadata name="AccumulationRegister.РезервыТоваров.Dimension.Склад" id="b26b9924-40bb-469d-8aa4-27c137ad2e7c"/>
 		</Metadata>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя" id="a4507cbf-4587-40e1-a843-defa51c8e67f" configVersion="4a87e371546cf04592dbf1ec36c9e93000000000">
-			<Metadata name="BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя.Attribute.Клиент" id="53b8fedc-bee0-4c63-8eb0-50615e11a29f"/>
-			<Metadata name="BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя.Attribute.ЗаказКлиента" id="96531788-c45c-407e-ab94-75d3593614fc"/>
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента" id="a4507cbf-4587-40e1-a843-defa51c8e67f" configVersion="28a055064e65a943bde812f1b86ec8af00000000">
+			<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Attribute.Клиент" id="53b8fedc-bee0-4c63-8eb0-50615e11a29f"/>
+			<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Attribute.ЗаказКлиента" id="96531788-c45c-407e-ab94-75d3593614fc"/>
 		</Metadata>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя.Flowchart" id="a4507cbf-4587-40e1-a843-defa51c8e67f.7" configVersion="f57a059584ddac4cbc1bd3f267743a5600000000"/>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаВнешнегоПокупателя.ObjectModule" id="a4507cbf-4587-40e1-a843-defa51c8e67f.6" configVersion="c9ab5714427e3f42ac12a10f9f1419a800000000"/>
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Flowchart" id="a4507cbf-4587-40e1-a843-defa51c8e67f.7" configVersion="bee52a2b57790d4480470da0e2fe17ec00000000"/>
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.ObjectModule" id="a4507cbf-4587-40e1-a843-defa51c8e67f.6" configVersion="eb07617fbed239429313b9eb877161e700000000"/>
 		<Metadata name="Catalog.БанковскиеСчета" id="0d260492-1f7a-45c8-b248-0b3dcc5b4873" configVersion="1f17b0781f47584ca5dc5418c62c193300000000">
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.НомерСчета" id="4df1cc66-0a93-48b8-ade1-5d2229488e62"/>
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.НаименованиеБанка" id="7c6406a4-f76c-4cd4-af7e-dfb7f53a91e1"/>
@@ -35,7 +35,8 @@
 			<Metadata name="Catalog.Договоры.Attribute.ВидЦен" id="6c6ac4d2-0896-4a38-aa93-b1075c3f0f90"/>
 			<Metadata name="Catalog.Договоры.Attribute.СрокДействия" id="c9147d3e-f155-44aa-80dd-2c4673cd865f"/>
 		</Metadata>
-		<Metadata name="Catalog.Должности" id="804f9879-af00-4996-aa4d-c6d0a4d7e861" configVersion="0ba1830828d81f4fa18315a6e95f4cbe00000000"/>
+		<Metadata name="Catalog.Должности" id="804f9879-af00-4996-aa4d-c6d0a4d7e861" configVersion="d8667a8e0b2f064294c7bd8d9b98ee6000000000"/>
+		<Metadata name="Catalog.Должности.Predefined" id="804f9879-af00-4996-aa4d-c6d0a4d7e861.1c" configVersion="c610dccebbc7b3469dda23c93dffad8c00000000"/>
 		<Metadata name="Catalog.ЕдиницыИзмерения" id="7737aacc-81a3-4578-b1bd-c151d23ee968" configVersion="33c25d60d26ced41bf4ba186f7a514de00000000"/>
 		<Metadata name="Catalog.КонтактныеЛица" id="02009951-7eb6-4687-95e5-17ddc57dc027" configVersion="0f5c3a9a32d48943b6fe1abf55a8778f00000000">
 			<Metadata name="Catalog.КонтактныеЛица.Attribute.Клиент" id="3957594e-edc2-4293-8dd7-8306c79c1409"/>
@@ -85,7 +86,7 @@
 		</Metadata>
 		<Metadata name="DataProcessor.ЗагрузкаПрайсЛистов.Form.Форма" id="fc80c6fa-62e9-4ecc-b628-a4cdcdb717ae" configVersion="42e86b62ee691f4db6a669bedde387f200000000"/>
 		<Metadata name="DataProcessor.ЗагрузкаПрайсЛистов.Form.Форма.Form" id="fc80c6fa-62e9-4ecc-b628-a4cdcdb717ae.0" configVersion="e4d9fdc45cbf5a4fac371999b587ea4200000000"/>
-		<Metadata name="Document.ВозвратТоваровОтКлиента" id="9a8d6388-02d4-430b-93ce-c3d8fb8f1d6d" configVersion="ebdd7e32320ed544879a53bf39aca0f400000000">
+		<Metadata name="Document.ВозвратТоваровОтКлиента" id="9a8d6388-02d4-430b-93ce-c3d8fb8f1d6d" configVersion="e7c054a8ce3ef341aa0f7fed7323899b00000000">
 			<Metadata name="Document.ВозвратТоваровОтКлиента.Attribute.ЗаказОснование" id="05a2d2cb-7ac5-4d30-b519-d743b0929a29"/>
 			<Metadata name="Document.ВозвратТоваровОтКлиента.TabularSection.Товары.Attribute.Количество" id="49bf9a5b-4dbd-490e-933d-463bcfbf9ee2"/>
 			<Metadata name="Document.ВозвратТоваровОтКлиента.TabularSection.Товары.Attribute.Сумма" id="5e523205-47ea-44a3-b6a9-c86c5bc3f2f0"/>
@@ -101,8 +102,8 @@
 			<Metadata name="Document.ВозвратТоваровОтКлиента.Attribute.Ответственный" id="f774a53f-0d49-4571-a60b-f2f5349c73ff"/>
 		</Metadata>
 		<Metadata name="Document.ВозвратТоваровОтКлиента.AdditionalIndexes" id="9a8d6388-02d4-430b-93ce-c3d8fb8f1d6d.3" configVersion="5e4e43320ddd1b4aa96a7d06dae2830000000000"/>
-		<Metadata name="Document.ВозвратТоваровОтКлиента.Form.ФормаДокумента" id="e7f01260-d579-4a52-927b-9394569c1b88" configVersion="e9cb22624547914f9c2e140e51a3d38200000000"/>
-		<Metadata name="Document.ВозвратТоваровОтКлиента.Form.ФормаДокумента.Form" id="e7f01260-d579-4a52-927b-9394569c1b88.0" configVersion="8e308ab45e0e72418b88d193267a1e0100000000"/>
+		<Metadata name="Document.ВозвратТоваровОтКлиента.Form.ФормаДокумента" id="e7f01260-d579-4a52-927b-9394569c1b88" configVersion="4757e3f464b0f549a23eca5de79c3a8700000000"/>
+		<Metadata name="Document.ВозвратТоваровОтКлиента.Form.ФормаДокумента.Form" id="e7f01260-d579-4a52-927b-9394569c1b88.0" configVersion="42e24baf5dea304ca9d93ee71721f8f600000000"/>
 		<Metadata name="Document.ВозвратТоваровОтКлиента.Help" id="9a8d6388-02d4-430b-93ce-c3d8fb8f1d6d.1" configVersion="bb51ff3b3813a74f8b4655cdc1eedb4400000000"/>
 		<Metadata name="Document.ВозвратТоваровОтКлиента.ManagerModule" id="9a8d6388-02d4-430b-93ce-c3d8fb8f1d6d.2" configVersion="363929cdb5c5f14a94f4daf83fe144ea00000000"/>
 		<Metadata name="Document.ВозвратТоваровОтКлиента.ObjectModule" id="9a8d6388-02d4-430b-93ce-c3d8fb8f1d6d.0" configVersion="7b827ea2be62ee4da810f56391c75dbd00000000"/>
@@ -120,12 +121,12 @@
 			<Metadata name="Document.ВозвратТоваровПоставщику.TabularSection.Товары.Attribute.Цена" id="e7cebfb1-9fef-4abf-ae51-c98b9d2aa01f"/>
 		</Metadata>
 		<Metadata name="Document.ВозвратТоваровПоставщику.AdditionalIndexes" id="1485508a-4498-4852-9884-c0e233829e78.3" configVersion="3f5ffcf84cf43640a780115f59b5adce00000000"/>
-		<Metadata name="Document.ВозвратТоваровПоставщику.Form.ФормаДокумента" id="5375693e-1049-48c0-a152-b4837e724d64" configVersion="dd9d261439372d49b28049b9f17b807f00000000"/>
-		<Metadata name="Document.ВозвратТоваровПоставщику.Form.ФормаДокумента.Form" id="5375693e-1049-48c0-a152-b4837e724d64.0" configVersion="fd1189aa134f8444b201443cfe1aad7600000000"/>
+		<Metadata name="Document.ВозвратТоваровПоставщику.Form.ФормаДокумента" id="5375693e-1049-48c0-a152-b4837e724d64" configVersion="45752f0f06fbed42a93a09922d40325300000000"/>
+		<Metadata name="Document.ВозвратТоваровПоставщику.Form.ФормаДокумента.Form" id="5375693e-1049-48c0-a152-b4837e724d64.0" configVersion="68ba846ade9a6d4d8dbe5faf0736c35c00000000"/>
 		<Metadata name="Document.ВозвратТоваровПоставщику.Help" id="1485508a-4498-4852-9884-c0e233829e78.1" configVersion="772a58928788a143b96106d25977b54f00000000"/>
 		<Metadata name="Document.ВозвратТоваровПоставщику.ManagerModule" id="1485508a-4498-4852-9884-c0e233829e78.2" configVersion="e5e8cced8a31724bbc10f7ef1f173cd600000000"/>
 		<Metadata name="Document.ВозвратТоваровПоставщику.ObjectModule" id="1485508a-4498-4852-9884-c0e233829e78.0" configVersion="f74e4661faeadc46873133a004af2dec00000000"/>
-		<Metadata name="Document.ЗаказКлиента" id="29171888-0f1e-4cdb-b41e-d78e5af553d4" configVersion="8850cd3afeb0aa449890026051d9852100000000">
+		<Metadata name="Document.ЗаказКлиента" id="29171888-0f1e-4cdb-b41e-d78e5af553d4" configVersion="4b6dc21c117fec44afc69eaf41eef5bb00000000">
 			<Metadata name="Document.ЗаказКлиента.Attribute.СуммаДокумента" id="21887177-30d1-4da7-a489-3d5127950e9e"/>
 			<Metadata name="Document.ЗаказКлиента.Attribute.Договор" id="28441f7c-f143-47d3-8273-7aecfa430a89"/>
 			<Metadata name="Document.ЗаказКлиента.TabularSection.Товары" id="28bd2b16-14ae-44e3-8021-9f08c1d4a754"/>
@@ -145,12 +146,12 @@
 			<Metadata name="Document.ЗаказКлиента.Attribute.Клиент" id="fb36b21c-d1b2-4093-8821-64c54d40edc7"/>
 		</Metadata>
 		<Metadata name="Document.ЗаказКлиента.Command.Печать.CommandModule" id="62f6160a-b0e4-43bf-aaa0-17ddf8ae8c55.2" configVersion="42098a79fd32de4fbb6de1bbe7cf1a7a00000000"/>
-		<Metadata name="Document.ЗаказКлиента.Form.ФормаДокумента" id="51dcc367-1759-431c-ac16-7e8247905e76" configVersion="137e6825f9d15942a9be43046d6ecf1d00000000"/>
-		<Metadata name="Document.ЗаказКлиента.Form.ФормаДокумента.Form" id="51dcc367-1759-431c-ac16-7e8247905e76.0" configVersion="f0a3520db77da1469a23e7a3f78cf68800000000"/>
+		<Metadata name="Document.ЗаказКлиента.Form.ФормаДокумента" id="51dcc367-1759-431c-ac16-7e8247905e76" configVersion="6f0e9fc2d8e18846b5b4d2c10361425c00000000"/>
+		<Metadata name="Document.ЗаказКлиента.Form.ФормаДокумента.Form" id="51dcc367-1759-431c-ac16-7e8247905e76.0" configVersion="f86065e53d8c364bb4c1b3f60e7f84f100000000"/>
 		<Metadata name="Document.ЗаказКлиента.Form.ФормаСписка" id="d57b55a7-3cf3-41ec-935e-3d1574bbc4c5" configVersion="c1f1959716c6e842a57fcbd224132faf00000000"/>
 		<Metadata name="Document.ЗаказКлиента.Form.ФормаСписка.Form" id="d57b55a7-3cf3-41ec-935e-3d1574bbc4c5.0" configVersion="f8ded89f95c7ea43835a88dcfbc9136500000000"/>
 		<Metadata name="Document.ЗаказКлиента.ManagerModule" id="29171888-0f1e-4cdb-b41e-d78e5af553d4.2" configVersion="ee431e8e721b784b87855452a8e06b8900000000"/>
-		<Metadata name="Document.ЗаказКлиента.ObjectModule" id="29171888-0f1e-4cdb-b41e-d78e5af553d4.0" configVersion="40fc2d3cb1bb6a4e936bc9388bc7f17300000000"/>
+		<Metadata name="Document.ЗаказКлиента.ObjectModule" id="29171888-0f1e-4cdb-b41e-d78e5af553d4.0" configVersion="ff5c179ae3bf0e449a358229df7fdeaa00000000"/>
 		<Metadata name="Document.ЗаказКлиента.Template.Печать" id="f744eb21-411e-4a19-b09c-40f4842ba7a4" configVersion="fd2b125ed381394e8004cbe46096461e00000000"/>
 		<Metadata name="Document.ЗаказКлиента.Template.Печать.Template" id="f744eb21-411e-4a19-b09c-40f4842ba7a4.0" configVersion="26ab5539aa0f2c4590442f9b69ef43bd00000000"/>
 		<Metadata name="Document.ЗаказПоставщику" id="3f367d5c-97a0-4493-896b-9df4e39168b8" configVersion="1f4328b16977eb409e0519f80796c2e900000000">
@@ -215,7 +216,7 @@
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.Товары.Attribute.Цена" id="e0a11859-5db7-4988-b1e8-8b50d12a484e"/>
 		</Metadata>
 		<Metadata name="Document.ПоступлениеТоваров.ObjectModule" id="4d59d3de-1fcc-467d-95da-502fa552077d.0" configVersion="507de7f7b53d674f8158755c86182b4500000000"/>
-		<Metadata name="Document.РеализацияТоваровУслуг" id="e4c74890-cde2-4205-9017-93c64b0211e5" configVersion="dd11b06c285fad46b2868d222ec10c8600000000">
+		<Metadata name="Document.РеализацияТоваровУслуг" id="e4c74890-cde2-4205-9017-93c64b0211e5" configVersion="b0c836987991aa4798253830df9aae5f00000000">
 			<Metadata name="Document.РеализацияТоваровУслуг.TabularSection.Товары.Attribute.Сумма" id="1ffa7d8d-6c45-4e15-a18b-bbae98f63f19"/>
 			<Metadata name="Document.РеализацияТоваровУслуг.Attribute.Ответственный" id="2f91131d-b9d9-4b13-b982-dfd4982dd368"/>
 			<Metadata name="Document.РеализацияТоваровУслуг.TabularSection.Товары.Attribute.Номенклатура" id="2fa79ff4-d61f-44be-b294-226d5cd5ea63"/>
@@ -232,10 +233,10 @@
 			<Metadata name="Document.РеализацияТоваровУслуг.Attribute.Клиент" id="f0dd7923-345d-4fc1-871b-6a185b75978c"/>
 		</Metadata>
 		<Metadata name="Document.РеализацияТоваровУслуг.Command.Печать.CommandModule" id="614550db-9064-4bae-b8c7-98bf8719496a.2" configVersion="24743972cc3ca744b10d829ed7473da700000000"/>
-		<Metadata name="Document.РеализацияТоваровУслуг.Form.ФормаДокумента" id="3e8f7f75-3f6e-4109-97c1-9cfdf8453918" configVersion="eda1ff3c7421e549a9ec84067c894b1000000000"/>
-		<Metadata name="Document.РеализацияТоваровУслуг.Form.ФормаДокумента.Form" id="3e8f7f75-3f6e-4109-97c1-9cfdf8453918.0" configVersion="a59b6a89006d9948bfa09a0aa249c83e00000000"/>
+		<Metadata name="Document.РеализацияТоваровУслуг.Form.ФормаДокумента" id="3e8f7f75-3f6e-4109-97c1-9cfdf8453918" configVersion="2e0d8b5c9289104a978f331de40f02f800000000"/>
+		<Metadata name="Document.РеализацияТоваровУслуг.Form.ФормаДокумента.Form" id="3e8f7f75-3f6e-4109-97c1-9cfdf8453918.0" configVersion="07e3717b3de2574c8f3dfedf95cd602400000000"/>
 		<Metadata name="Document.РеализацияТоваровУслуг.ManagerModule" id="e4c74890-cde2-4205-9017-93c64b0211e5.2" configVersion="f7d91769fd4b4641a60ec2840479690000000000"/>
-		<Metadata name="Document.РеализацияТоваровУслуг.ObjectModule" id="e4c74890-cde2-4205-9017-93c64b0211e5.0" configVersion="d643844a63bcfa458a2fbddcfac44b7000000000"/>
+		<Metadata name="Document.РеализацияТоваровУслуг.ObjectModule" id="e4c74890-cde2-4205-9017-93c64b0211e5.0" configVersion="cf6c61032192c54f91f0ac2976067ac700000000"/>
 		<Metadata name="Document.РеализацияТоваровУслуг.Template.Печать" id="9713255c-839e-437a-92be-c5640be66602" configVersion="fcd4a6d16488f148a624073c941d86c200000000"/>
 		<Metadata name="Document.РеализацияТоваровУслуг.Template.Печать.Template" id="9713255c-839e-437a-92be-c5640be66602.0" configVersion="644d67918832ab47b4fc1529d213ae4d00000000"/>
 		<Metadata name="Document.СписаниеТоваров" id="827e2795-03f5-42e0-88a9-69797efda094" configVersion="6241d61d961f67468948e1cea716d0a300000000">
@@ -267,8 +268,9 @@
 			<Metadata name="Enum.СпособПолучения.EnumValue.Самовывоз" id="5f1ba04f-1d40-4fe7-845b-309211fe486f"/>
 		</Metadata>
 		<Metadata name="Enum.СтавкиНДС" id="effc01ef-ec6b-4b00-a7dd-e0ac2146214c" configVersion="d1a1ac615f411740be2166c0bda7735b00000000"/>
-		<Metadata name="Enum.СтатусыЗаказов" id="cc8c6629-c6c1-4af0-a849-fdeda67b954a" configVersion="7c9da9e79e69644ca3ac1ff6a15451f500000000">
+		<Metadata name="Enum.СтатусыЗаказов" id="cc8c6629-c6c1-4af0-a849-fdeda67b954a" configVersion="ad3717e0c956594f8d809f603f46a50a00000000">
 			<Metadata name="Enum.СтатусыЗаказов.EnumValue.КОтгрузке" id="6268b175-da8d-4d0e-a583-2aeda9f44346"/>
+			<Metadata name="Enum.СтатусыЗаказов.EnumValue.ОжидаетПоставки" id="75a74505-44ce-4d7f-adf2-4dbc3d50ba93"/>
 			<Metadata name="Enum.СтатусыЗаказов.EnumValue.Новый" id="81f8e1f5-348e-490b-9e92-2373c84b0277"/>
 			<Metadata name="Enum.СтатусыЗаказов.EnumValue.ВРезерве" id="d910b7da-53f3-4f36-af84-8dd6557ee2e1"/>
 			<Metadata name="Enum.СтатусыЗаказов.EnumValue.Закрыт" id="dac2d538-33c8-4672-bc6a-e6152087f77b"/>
@@ -312,7 +314,7 @@
 		<Metadata name="Subsystem.Закупки" id="0b6547c1-0a6a-4c50-ab56-c9bfc401701e" configVersion="becf868f8a06bf4884043f4559f5237000000000"/>
 		<Metadata name="Subsystem.Продажи" id="75cb6c7a-9eec-4f46-9808-e0d5b95e8e12" configVersion="3ff20fa50d5f5840b750110da355f2c900000000"/>
 		<Metadata name="Subsystem.Склад" id="1384ab25-53a4-40c7-b0ad-d293ae955eec" configVersion="8916fe626cfab645a1ec17b8e3ba9f5a00000000"/>
-		<Metadata name="Task.ЗадачиСотрудников" id="17c2ea0a-669f-48ed-8e02-2ba95edea15d" configVersion="08c1ed6ecb5d0a499671e267192ebda700000000">
+		<Metadata name="Task.ЗадачиСотрудников" id="17c2ea0a-669f-48ed-8e02-2ba95edea15d" configVersion="bf990475a476b948ab7b029dab8405dc00000000">
 			<Metadata name="Task.ЗадачиСотрудников.AddressingAttribute.Исполнитель" id="702ee7e8-89d5-458c-981e-a3515ad2ed76"/>
 		</Metadata>
 		<Metadata name="Task.ЗадачиСотрудников.Form.ФормаСписка" id="c8661abb-6f67-40f9-b9f3-5e0403c9cf1c" configVersion="871f462beeff654cae1cfe6239d10ded00000000"/>

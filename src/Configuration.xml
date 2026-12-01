@@ -302,7 +302,7 @@
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
 			<AccumulationRegister>ВзаиморасчетыСКонтрагентами</AccumulationRegister>
 			<AccumulationRegister>РезервыТоваров</AccumulationRegister>
-			<BusinessProcess>ОбработкаЗаказаВнешнегоПокупателя</BusinessProcess>
+			<BusinessProcess>ОбработкаЗаказаКлиента</BusinessProcess>
 			<Task>ЗадачиСотрудников</Task>
 		</ChildObjects>
 	</Configuration>
