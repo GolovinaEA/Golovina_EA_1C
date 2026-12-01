@@ -183,6 +183,8 @@
 		<InputField name="СуммаДокумента" id="25">
 			<DataPath>Объект.СуммаДокумента</DataPath>
 			<ReadOnly>true</ReadOnly>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 			<EditMode>EnterOnInput</EditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="26"/>

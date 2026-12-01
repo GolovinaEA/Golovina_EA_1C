@@ -164,6 +164,7 @@
 						<InputField name="СуммаДокумента" id="19">
 							<DataPath>1/0:ecbd1eec-72d9-434e-a4ff-c6c297bb5879</DataPath>
 							<ReadOnly>true</ReadOnly>
+							<HorizontalAlign>Right</HorizontalAlign>
 							<EditMode>EnterOnInput</EditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="20"/>

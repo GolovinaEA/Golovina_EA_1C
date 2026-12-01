@@ -58,12 +58,12 @@
 					<ContextMenu name="ДанныеПрайсаНомерСтрокиКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ДанныеПрайсаНомерСтрокиРасширеннаяПодсказка" id="19"/>
 				</LabelField>
-				<InputField name="ДанныеПрайсаАртикулИлиНаименование" id="20">
-					<DataPath>Объект.ДанныеПрайса.АртикулИлиНаименование</DataPath>
+				<InputField name="ДанныеПрайсаНоменклатура" id="28">
+					<DataPath>Объект.ДанныеПрайса.Номенклатура</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-					<ContextMenu name="ДанныеПрайсаАртикулИлиНаименованиеКонтекстноеМеню" id="21"/>
-					<ExtendedTooltip name="ДанныеПрайсаАртикулИлиНаименованиеРасширеннаяПодсказка" id="22"/>
+					<ContextMenu name="ДанныеПрайсаНоменклатураКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ДанныеПрайсаНоменклатураРасширеннаяПодсказка" id="30"/>
 				</InputField>
 				<InputField name="ДанныеПрайсаЦена" id="23">
 					<DataPath>Объект.ДанныеПрайса.Цена</DataPath>

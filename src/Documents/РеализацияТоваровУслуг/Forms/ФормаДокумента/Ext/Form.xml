@@ -61,13 +61,6 @@
 			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="23"/>
 			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="24"/>
 		</InputField>
-		<InputField name="СуммаДокумента" id="25">
-			<DataPath>Объект.СуммаДокумента</DataPath>
-			<EditMode>EnterOnInput</EditMode>
-			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="26"/>
-			<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="27"/>
-		</InputField>
 		<Table name="Товары" id="28">
 			<Representation>List</Representation>
 			<AutoInsertNewRow>true</AutoInsertNewRow>
@@ -146,6 +139,16 @@
 				</InputField>
 			</ChildItems>
 		</Table>
+		<InputField name="СуммаДокумента" id="25">
+			<DataPath>Объект.СуммаДокумента</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="27"/>
+		</InputField>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
