@@ -306,6 +306,13 @@
 		</right>
 	</object>
 	<object>
+		<name>FilterCriterion.СвязанныеДокументы</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПричиныСписания</name>
 		<right>
 			<name>Read</name>

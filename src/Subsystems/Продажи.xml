@@ -26,6 +26,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Report.АнализВыдачиИРасходовПодразделений</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ЗадолженностьКлиентов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ПрайсЛистНоменклатуры</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">FilterCriterion.СвязанныеДокументы</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
