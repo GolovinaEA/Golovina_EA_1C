@@ -28,14 +28,17 @@
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.НаименованиеБанка" id="7c6406a4-f76c-4cd4-af7e-dfb7f53a91e1"/>
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.БИК" id="e4a20955-3aff-47f8-8cec-d2d73cbea867"/>
 		</Metadata>
-		<Metadata name="Catalog.ВидыНоменклатуры" id="39e14eff-ec5a-4214-9662-aa62c277d002" configVersion="8641b7c7d804954094440f873cdc78ba00000000"/>
+		<Metadata name="Catalog.ВидыНоменклатуры" id="39e14eff-ec5a-4214-9662-aa62c277d002" configVersion="7cbda2225d2a6a4f86baf8adea00a34000000000">
+			<Metadata name="Catalog.ВидыНоменклатуры.Attribute.СтавкаНДСПоУмолчанию" id="95d53434-4f55-451c-87e5-59c0edd07192"/>
+			<Metadata name="Catalog.ВидыНоменклатуры.Attribute.ЕдиницаИзмеренияПоУмолчанию" id="cc30a350-898a-4ebc-b6c5-20b38421271d"/>
+		</Metadata>
 		<Metadata name="Catalog.Договоры" id="8c3c48ac-c257-4a06-b9a4-b182204c106e" configVersion="11a2590d1048394d861e83c9e6db919000000000">
 			<Metadata name="Catalog.Договоры.Attribute.НомерДоговора" id="306d1879-1a06-4531-a4b5-204d840467d5"/>
 			<Metadata name="Catalog.Договоры.Attribute.ДатаДоговора" id="562b25e7-6095-4acf-8956-4d7e359dffe7"/>
 			<Metadata name="Catalog.Договоры.Attribute.ВидЦен" id="6c6ac4d2-0896-4a38-aa93-b1075c3f0f90"/>
 			<Metadata name="Catalog.Договоры.Attribute.СрокДействия" id="c9147d3e-f155-44aa-80dd-2c4673cd865f"/>
 		</Metadata>
-		<Metadata name="Catalog.Должности" id="804f9879-af00-4996-aa4d-c6d0a4d7e861" configVersion="d8667a8e0b2f064294c7bd8d9b98ee6000000000"/>
+		<Metadata name="Catalog.Должности" id="804f9879-af00-4996-aa4d-c6d0a4d7e861" configVersion="edb06ef1299906479bec5ba219fe4f8600000000"/>
 		<Metadata name="Catalog.Должности.Predefined" id="804f9879-af00-4996-aa4d-c6d0a4d7e861.1c" configVersion="c610dccebbc7b3469dda23c93dffad8c00000000"/>
 		<Metadata name="Catalog.ЕдиницыИзмерения" id="7737aacc-81a3-4578-b1bd-c151d23ee968" configVersion="33c25d60d26ced41bf4ba186f7a514de00000000"/>
 		<Metadata name="Catalog.КонтактныеЛица" id="02009951-7eb6-4687-95e5-17ddc57dc027" configVersion="0f5c3a9a32d48943b6fe1abf55a8778f00000000">
@@ -48,7 +51,7 @@
 			<Metadata name="Catalog.Контрагенты.Attribute.ТипКонтрагента" id="dd23166c-eb82-42e2-9f84-6a3326d48814"/>
 		</Metadata>
 		<Metadata name="Catalog.КорпусаИПомещения" id="247d69cb-af75-42a7-9de6-370741d81b05" configVersion="65c7058b70bc5148a92abff1adbda79200000000"/>
-		<Metadata name="Catalog.Номенклатура" id="69327568-55e5-4a0d-ac43-ff85df646bd9" configVersion="87258d11bf4d9445a33251d657e9f50500000000">
+		<Metadata name="Catalog.Номенклатура" id="69327568-55e5-4a0d-ac43-ff85df646bd9" configVersion="63c7ae2feddac7478984bde495d3a5d300000000">
 			<Metadata name="Catalog.Номенклатура.Attribute.Артикул" id="16e889f5-e1dc-4d91-8e0f-22f9094b5de9"/>
 			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="17cfcb01-adaf-4c85-892d-0664b058e55d"/>
 			<Metadata name="Catalog.Номенклатура.Attribute.Штрихкод" id="58806703-de7e-479d-9064-7bc4c789699f"/>
@@ -57,7 +60,9 @@
 			<Metadata name="Catalog.Номенклатура.Attribute.ЕдиницаИзмерения" id="d91e81b6-c2b5-45a5-9a8d-5fec382137df"/>
 			<Metadata name="Catalog.Номенклатура.Attribute.СтавкаНДС" id="fd87da7e-091d-4271-9e63-83a004b2882c"/>
 		</Metadata>
-		<Metadata name="Catalog.Подразделения" id="2f79f1c6-9a2a-420a-a3fe-fe50c3bc484d" configVersion="b5b3856cf7580a40a2fc75d7a864932a00000000">
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента" id="2934d647-8e00-4f47-9d97-40fb354bb7e0" configVersion="603b47c4df862e45b1b689e2744adbaf00000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента.Form" id="2934d647-8e00-4f47-9d97-40fb354bb7e0.0" configVersion="7b7b96f9e3e7b949b347590f7e2e02cd00000000"/>
+		<Metadata name="Catalog.Подразделения" id="2f79f1c6-9a2a-420a-a3fe-fe50c3bc484d" configVersion="009d0ed629030149b008d3cdf401e95b00000000">
 			<Metadata name="Catalog.Подразделения.Attribute.Кабинет" id="3c7ee976-3a46-441b-9164-3cac3f8d349d"/>
 		</Metadata>
 		<Metadata name="Catalog.ПричиныСписания" id="6004cc91-4a64-42eb-86ff-cb2682bb0146" configVersion="a97dc14ef11ab946a80fe02224ec796600000000"/>
@@ -267,7 +272,11 @@
 			<Metadata name="Enum.СпособПолучения.EnumValue.ДоставкаВКабинет" id="46fb5208-80a1-4785-9f06-3bd48c5ab41e"/>
 			<Metadata name="Enum.СпособПолучения.EnumValue.Самовывоз" id="5f1ba04f-1d40-4fe7-845b-309211fe486f"/>
 		</Metadata>
-		<Metadata name="Enum.СтавкиНДС" id="effc01ef-ec6b-4b00-a7dd-e0ac2146214c" configVersion="d1a1ac615f411740be2166c0bda7735b00000000"/>
+		<Metadata name="Enum.СтавкиНДС" id="effc01ef-ec6b-4b00-a7dd-e0ac2146214c" configVersion="ca565fc5d9be5f488dbdcd94b2ee26d600000000">
+			<Metadata name="Enum.СтавкиНДС.EnumValue.НДС20" id="0350fb59-d70a-4ee1-a5c0-8cabcb124700"/>
+			<Metadata name="Enum.СтавкиНДС.EnumValue.БезНДС" id="d0d39983-847b-4c88-b72a-6bffb0ec9afb"/>
+			<Metadata name="Enum.СтавкиНДС.EnumValue.НДС10" id="ee14ccf2-2a11-4524-8f24-07982df9bd22"/>
+		</Metadata>
 		<Metadata name="Enum.СтатусыЗаказов" id="cc8c6629-c6c1-4af0-a849-fdeda67b954a" configVersion="ad3717e0c956594f8d809f603f46a50a00000000">
 			<Metadata name="Enum.СтатусыЗаказов.EnumValue.КОтгрузке" id="6268b175-da8d-4d0e-a583-2aeda9f44346"/>
 			<Metadata name="Enum.СтатусыЗаказов.EnumValue.ОжидаетПоставки" id="75a74505-44ce-4d7f-adf2-4dbc3d50ba93"/>
@@ -304,17 +313,17 @@
 		<Metadata name="Report.ПрайсЛистНоменклатуры.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="ad553ca0-ed5d-4c37-ba0f-d130e81173c6.0" configVersion="61c154ae24046e4e92f6012c3fff59e800000000"/>
 		<Metadata name="Role.Администратор" id="7523205a-c0b4-4db5-b47f-917c80497143" configVersion="bb96ce32ebf47d46b3526c8f56a66a7c00000000"/>
 		<Metadata name="Role.Администратор.Rights" id="7523205a-c0b4-4db5-b47f-917c80497143.0" configVersion="97cedec7a911e542958ab650d41132e800000000"/>
-		<Metadata name="Role.Кладовщик" id="1f442168-c0db-49fc-a187-0d76e42beb08" configVersion="e3d5cbd58880444da50316656f5ef23900000000"/>
-		<Metadata name="Role.Кладовщик.Rights" id="1f442168-c0db-49fc-a187-0d76e42beb08.0" configVersion="361b20e1aa56d04c80a906a3a16ad8f900000000"/>
+		<Metadata name="Role.Кладовщик" id="1f442168-c0db-49fc-a187-0d76e42beb08" configVersion="3243e1ad706a184abe88841016de889a00000000"/>
+		<Metadata name="Role.Кладовщик.Rights" id="1f442168-c0db-49fc-a187-0d76e42beb08.0" configVersion="f260754bc7e8ff44b4b5021fd905c94100000000"/>
 		<Metadata name="Role.МенеджерОИТО" id="0af848e7-e949-4a6d-882e-b8cab0a060ac" configVersion="d58938bafdec6e44bde4070a3baded7d00000000"/>
 		<Metadata name="Role.МенеджерОИТО.Rights" id="0af848e7-e949-4a6d-882e-b8cab0a060ac.0" configVersion="3608ec2000b4e94e9fc37d39c594353f00000000"/>
 		<Metadata name="Role.Сотрудник" id="ac73dc84-3725-4a75-8453-e5b44bf70c9c" configVersion="4481be398e988f46b229ceb5ba51426a00000000"/>
 		<Metadata name="Role.Сотрудник.Rights" id="ac73dc84-3725-4a75-8453-e5b44bf70c9c.0" configVersion="597acc889c1b6b488b5e64f0e770822400000000"/>
 		<Metadata name="Subsystem.ВзаимозачетыИАналитика" id="9ecc840a-d632-4c8f-8b9f-94e0db89d97e" configVersion="bbf53205d25c3143a59dfbc7059bd58c00000000"/>
-		<Metadata name="Subsystem.Закупки" id="0b6547c1-0a6a-4c50-ab56-c9bfc401701e" configVersion="becf868f8a06bf4884043f4559f5237000000000"/>
+		<Metadata name="Subsystem.Закупки" id="0b6547c1-0a6a-4c50-ab56-c9bfc401701e" configVersion="3f55dfa8d0e0334ea7274c33c17fca5100000000"/>
 		<Metadata name="Subsystem.Продажи" id="75cb6c7a-9eec-4f46-9808-e0d5b95e8e12" configVersion="3ff20fa50d5f5840b750110da355f2c900000000"/>
-		<Metadata name="Subsystem.Склад" id="1384ab25-53a4-40c7-b0ad-d293ae955eec" configVersion="8916fe626cfab645a1ec17b8e3ba9f5a00000000"/>
-		<Metadata name="Task.ЗадачиСотрудников" id="17c2ea0a-669f-48ed-8e02-2ba95edea15d" configVersion="bf990475a476b948ab7b029dab8405dc00000000">
+		<Metadata name="Subsystem.Склад" id="1384ab25-53a4-40c7-b0ad-d293ae955eec" configVersion="fa790e8e151a4042927104c3a1ea7cc800000000"/>
+		<Metadata name="Task.ЗадачиСотрудников" id="17c2ea0a-669f-48ed-8e02-2ba95edea15d" configVersion="c5e5ef9b0e2ffd4b8f023c49b3e520fb00000000">
 			<Metadata name="Task.ЗадачиСотрудников.AddressingAttribute.Исполнитель" id="702ee7e8-89d5-458c-981e-a3515ad2ed76"/>
 		</Metadata>
 		<Metadata name="Task.ЗадачиСотрудников.Form.ФормаСписка" id="c8661abb-6f67-40f9-b9f3-5e0403c9cf1c" configVersion="871f462beeff654cae1cfe6239d10ded00000000"/>
