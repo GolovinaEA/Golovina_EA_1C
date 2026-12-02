@@ -257,7 +257,7 @@
 				<Group>false</Group>
 				<AddressingAttributes>
 					<AddressingAttribute ref="Task.ЗадачиСотрудников.AddressingAttribute.Исполнитель">
-						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">57de4e7c-5151-4a97-97a0-f25ba34b9e96.9a6a91d4-0474-4408-a0e5-f1f01cb63f59</Value>
+						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">Catalog.Должности.МенеджерОИТО</Value>
 					</AddressingAttribute>
 				</AddressingAttributes>
 			</Properties>
@@ -346,7 +346,7 @@
 				<Group>false</Group>
 				<AddressingAttributes>
 					<AddressingAttribute ref="Task.ЗадачиСотрудников.AddressingAttribute.Исполнитель">
-						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">57de4e7c-5151-4a97-97a0-f25ba34b9e96.2f85581a-a49a-4a3c-a242-8e7b19d88211</Value>
+						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">Catalog.Должности.Кладовщик</Value>
 					</AddressingAttribute>
 				</AddressingAttributes>
 			</Properties>
@@ -468,7 +468,7 @@
 				<Group>false</Group>
 				<AddressingAttributes>
 					<AddressingAttribute ref="Task.ЗадачиСотрудников.AddressingAttribute.Исполнитель">
-						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">57de4e7c-5151-4a97-97a0-f25ba34b9e96.2f85581a-a49a-4a3c-a242-8e7b19d88211</Value>
+						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">Catalog.Должности.Кладовщик</Value>
 					</AddressingAttribute>
 				</AddressingAttributes>
 			</Properties>

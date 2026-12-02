@@ -222,11 +222,11 @@
 		<ChildObjects>
 			<Attribute uuid="05a2d2cb-7ac5-4d30-b519-d743b0929a29">
 				<Properties>
-					<Name>ЗаказОснование</Name>
+					<Name>Основание</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Заказ основание</v8:content>
+							<v8:content>Основание</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

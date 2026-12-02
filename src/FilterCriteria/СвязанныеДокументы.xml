@@ -33,7 +33,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеТоваров.Attribute.ЗаказОснование</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровПоставщику.Attribute.ДокументПоступления</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияТоваровУслуг.Attribute.ЗаказОснование</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровОтКлиента.Attribute.ЗаказОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровОтКлиента.Attribute.Основание</xr:Item>
 			</Content>
 			<DefaultForm/>
 			<AuxiliaryForm/>
