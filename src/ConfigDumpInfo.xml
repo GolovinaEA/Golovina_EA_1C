@@ -17,11 +17,11 @@
 			<Metadata name="AccumulationRegister.РезервыТоваров.Dimension.ЗаказКлиента" id="7b7a4839-5252-4a83-9bcc-56e89c826d85"/>
 			<Metadata name="AccumulationRegister.РезервыТоваров.Dimension.Склад" id="b26b9924-40bb-469d-8aa4-27c137ad2e7c"/>
 		</Metadata>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента" id="a4507cbf-4587-40e1-a843-defa51c8e67f" configVersion="28a055064e65a943bde812f1b86ec8af00000000">
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента" id="a4507cbf-4587-40e1-a843-defa51c8e67f" configVersion="b6f2fb482765894f89d24a10a1dc221e00000000">
 			<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Attribute.Клиент" id="53b8fedc-bee0-4c63-8eb0-50615e11a29f"/>
 			<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Attribute.ЗаказКлиента" id="96531788-c45c-407e-ab94-75d3593614fc"/>
 		</Metadata>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Flowchart" id="a4507cbf-4587-40e1-a843-defa51c8e67f.7" configVersion="bee52a2b57790d4480470da0e2fe17ec00000000"/>
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Flowchart" id="a4507cbf-4587-40e1-a843-defa51c8e67f.7" configVersion="02831361a071004e96c3efe590a36bbc00000000"/>
 		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.ObjectModule" id="a4507cbf-4587-40e1-a843-defa51c8e67f.6" configVersion="eb07617fbed239429313b9eb877161e700000000"/>
 		<Metadata name="Catalog.БанковскиеСчета" id="0d260492-1f7a-45c8-b248-0b3dcc5b4873" configVersion="72f2156fea259e499fd4c312a97e57f600000000">
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.НомерСчета" id="4df1cc66-0a93-48b8-ade1-5d2229488e62"/>
