@@ -95,6 +95,9 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыКоличествоУчетноеКонтекстноеМеню" id="33"/>
 					<ExtendedTooltip name="ТоварыКоличествоУчетноеРасширеннаяПодсказка" id="34"/>
+					<Events>
+						<Event name="OnChange">ТоварыКоличествоУчетноеПриИзменении</Event>
+					</Events>
 				</InputField>
 				<InputField name="ТоварыКоличествоФактическое" id="35">
 					<DataPath>Объект.Товары.КоличествоФактическое</DataPath>
@@ -102,6 +105,9 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыКоличествоФактическоеКонтекстноеМеню" id="36"/>
 					<ExtendedTooltip name="ТоварыКоличествоФактическоеРасширеннаяПодсказка" id="37"/>
+					<Events>
+						<Event name="OnChange">ТоварыКоличествоФактическоеПриИзменении</Event>
+					</Events>
 				</InputField>
 				<InputField name="ТоварыОтклонение" id="38">
 					<DataPath>Объект.Товары.Отклонение</DataPath>
