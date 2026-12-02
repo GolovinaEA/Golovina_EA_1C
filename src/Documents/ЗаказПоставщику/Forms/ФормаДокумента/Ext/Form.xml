@@ -4,7 +4,16 @@
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
 	<ChildItems>
+		<InputField name="ЗаказОснование" id="60">
+			<DataPath>Объект.ЗаказОснование</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЗаказОснованиеКонтекстноеМеню" id="61"/>
+			<ExtendedTooltip name="ЗаказОснованиеРасширеннаяПодсказка" id="62"/>
+		</InputField>
 		<InputField name="Номер" id="1">
 			<DataPath>Объект.Number</DataPath>
 			<EditMode>EnterOnInput</EditMode>
