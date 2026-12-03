@@ -17,12 +17,12 @@
 			<Metadata name="AccumulationRegister.РезервыТоваров.Dimension.ЗаказКлиента" id="7b7a4839-5252-4a83-9bcc-56e89c826d85"/>
 			<Metadata name="AccumulationRegister.РезервыТоваров.Dimension.Склад" id="b26b9924-40bb-469d-8aa4-27c137ad2e7c"/>
 		</Metadata>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента" id="a4507cbf-4587-40e1-a843-defa51c8e67f" configVersion="b6f2fb482765894f89d24a10a1dc221e00000000">
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента" id="a4507cbf-4587-40e1-a843-defa51c8e67f" configVersion="a70d8e3400403f4fa683e2b26c2c250e00000000">
 			<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Attribute.Клиент" id="53b8fedc-bee0-4c63-8eb0-50615e11a29f"/>
 			<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Attribute.ЗаказКлиента" id="96531788-c45c-407e-ab94-75d3593614fc"/>
 		</Metadata>
 		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.Flowchart" id="a4507cbf-4587-40e1-a843-defa51c8e67f.7" configVersion="02831361a071004e96c3efe590a36bbc00000000"/>
-		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.ObjectModule" id="a4507cbf-4587-40e1-a843-defa51c8e67f.6" configVersion="eb07617fbed239429313b9eb877161e700000000"/>
+		<Metadata name="BusinessProcess.ОбработкаЗаказаКлиента.ObjectModule" id="a4507cbf-4587-40e1-a843-defa51c8e67f.6" configVersion="3a3653a9fc1364409b335a30d244243800000000"/>
 		<Metadata name="Catalog.БанковскиеСчета" id="0d260492-1f7a-45c8-b248-0b3dcc5b4873" configVersion="72f2156fea259e499fd4c312a97e57f600000000">
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.НомерСчета" id="4df1cc66-0a93-48b8-ade1-5d2229488e62"/>
 			<Metadata name="Catalog.БанковскиеСчета.Attribute.НаименованиеБанка" id="7c6406a4-f76c-4cd4-af7e-dfb7f53a91e1"/>
@@ -308,7 +308,7 @@
 			<Metadata name="Enum.ТипыКонтрагентов.EnumValue.Поставщик" id="a9c9f275-8303-458d-91d1-f6daa0a86a75"/>
 			<Metadata name="Enum.ТипыКонтрагентов.EnumValue.ВнешнийПокупатель" id="ec9bf903-5918-4bc3-955b-106bdd16dbdc"/>
 		</Metadata>
-		<Metadata name="FilterCriterion.СвязанныеДокументы" id="588b2115-de3b-4f1f-975b-1636bf9d23ba" configVersion="f095a7bea4f2384aa19a6e0c9917548700000000"/>
+		<Metadata name="FilterCriterion.СвязанныеДокументы" id="588b2115-de3b-4f1f-975b-1636bf9d23ba" configVersion="01d622fe44dec142af374700fe1ea55400000000"/>
 		<Metadata name="InformationRegister.ЦеныНоменклатуры" id="1859341d-b24a-44f3-9483-2f3d6063b9e1" configVersion="d8b25243ec281645b3c239a63a0cadba00000000">
 			<Metadata name="InformationRegister.ЦеныНоменклатуры.Dimension.Номенклатура" id="42797c21-e428-4f07-a069-f13d89984e83"/>
 			<Metadata name="InformationRegister.ЦеныНоменклатуры.Resource.Цена" id="7cfe18e4-07a9-48f6-b032-bda9d0ac888b"/>

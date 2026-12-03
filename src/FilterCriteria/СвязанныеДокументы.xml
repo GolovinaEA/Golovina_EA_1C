@@ -24,12 +24,14 @@
 				<v8:Type>cfg:DocumentRef.ВозвратТоваровОтКлиента</v8:Type>
 				<v8:Type>cfg:DocumentRef.ВозвратТоваровПоставщику</v8:Type>
 				<v8:Type>cfg:DocumentRef.ЗаказКлиента</v8:Type>
+				<v8:Type>cfg:DocumentRef.ИнвентаризацияТоваров</v8:Type>
 				<v8:Type>cfg:DocumentRef.ЗаказПоставщику</v8:Type>
 				<v8:Type>cfg:DocumentRef.ПоступлениеТоваров</v8:Type>
 				<v8:Type>cfg:DocumentRef.РеализацияТоваровУслуг</v8:Type>
 			</Type>
 			<UseStandardCommands>true</UseStandardCommands>
 			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаказПоставщику.Attribute.ЗаказОснование</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеТоваров.Attribute.ЗаказОснование</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровПоставщику.Attribute.ДокументПоступления</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияТоваровУслуг.Attribute.ЗаказОснование</xr:Item>
